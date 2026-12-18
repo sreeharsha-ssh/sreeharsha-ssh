@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Harsha! 👋
 
-<!--
-**sreeharsha-ssh/sreeharsha-ssh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Software Engineer with experience in backend application development and a growing interest in systems software engineering and AI infrastructure.
 
-Here are some ideas to get you started:
+I am currently strengthening my computer science fundamentals through hands-on learning, independent implementations, and engineering experiments.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Background
+
+- Languages: Java, C++, Python
+- Backend: Spring Boot, REST APIs, Kafka
+- Tools: Git, Linux, Docker, Kubernetes
+
+## Currently Learning
+
+- Modern C++ and C programming
+- Linux systems programming
+- Operating systems and computer architecture
+- Debugging and performance engineering
+
+## Areas of Interest
+
+- Systems Software Engineering
+- High-Performance Computing
+- Distributed Systems
+- GPU Computing
+- AI Systems and Infrastructure
+
+## Engineering Portfolio
+
+This profile documents my technical learning, independent projects, and engineering experiments.
+
+## Education
+
+- M.S. in Computer Software Engineering
+- B.Tech. in Electrical and Electronics Engineering
