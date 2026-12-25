@@ -1,8 +1,6 @@
 # Hi, I'm Harsha! 👋
 
-I'm a Software Engineer with experience in backend application development and a growing interest in systems software engineering and AI infrastructure.
-
-I am currently strengthening my computer science fundamentals through hands-on learning, independent implementations, and engineering experiments.
+I'm a Software Engineer with experience in backend application development and a growing interest in systems software engineering and AI infrastructure. I use this repo to keep notes, small builds, and experiments as I dig deeper under the hood.
 
 ## Technical Background
 
@@ -12,22 +10,19 @@ I am currently strengthening my computer science fundamentals through hands-on l
 
 ## Currently Learning
 
-- Modern C++ and C programming
-- Linux systems programming
-- Operating systems and computer architecture
-- Debugging and performance engineering
+- Modern C++ and C
+- Linux systems programming, OS Internals
+- Computer architecture, profiling, and performance tuning
 
 ## Areas of Interest
 
 - Systems Software Engineering
-- High-Performance Computing
-- Distributed Systems
-- GPU Computing
-- AI Systems and Infrastructure
+- High-performance computing and GPU programming
+- Distributed systems and AI infrastructure
 
-## Engineering Portfolio
+## Engineering Portfolio(How This Portfolio Is Organized)
 
-This profile documents my technical learning, independent projects, and engineering experiments.
+This profile documents my technical learning, independent projects, and engineering experiments. I built to test an idea, break a mental model, or verify a benchmark.
 
 ## Education
 
